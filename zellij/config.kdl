@@ -56,6 +56,14 @@ keybinds clear-defaults=true {
         bind "t" { SwitchToMode "normal"; }
         bind "x" { CloseTab; SwitchToMode "locked"; }
         bind "tab" { ToggleTab; }
+        bind "Ctrl r" {
+          OverrideLayout {
+            layout "default"
+            apply_only_to_active_tab true
+            retain_existing_terminal_panes true
+          }
+          SwitchToMode "locked"
+        }
     }
     resize {
         bind "left" { Resize "Increase left"; }
@@ -397,7 +405,7 @@ pane_frame_style "full"
 //   - true (default)
 //   - false
 // 
-// session_serialization false
+session_serialization true
  
 // Whether pane viewports are serialized along with the session, default is false
 // Options:
@@ -421,7 +429,7 @@ pane_frame_style "full"
  
 // How often in seconds sessions are serialized
 // 
-// serialization_interval 10000
+serialization_interval 300
  
 // Enable or disable writing of session metadata to disk (if disabled, other sessions might not know
 // metadata info on this session)
