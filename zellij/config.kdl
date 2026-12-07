@@ -61,6 +61,7 @@ keybinds clear-defaults=true {
             layout "default"
             apply_only_to_active_tab true
             retain_existing_terminal_panes true
+            retain_existing_plugin_panes false
           }
           SwitchToMode "locked"
         }

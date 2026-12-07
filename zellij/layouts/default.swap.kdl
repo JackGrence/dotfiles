@@ -1,11 +1,8 @@
 tab_template name="ui" {
    pane size=1 borderless=true {
-       plugin location="tab-bar"
+       plugin location="compact-bar"
    }
    children
-   pane size=1 borderless=true {
-       plugin location="status-bar"
-   }
 }
 
 pane_template name="sep" {
